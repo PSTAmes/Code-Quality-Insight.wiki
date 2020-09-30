@@ -1,1 +1,1 @@
-![](images/Use%20Case.png)
+![](https://github.com/PSTAmes/Code-Quality-Insight/blob/images/Use%20Case.png)
